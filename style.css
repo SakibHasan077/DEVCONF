@@ -111,3 +111,55 @@ header {
   padding: 20px 55px;
 }
 /* Header Section End  */
+
+/* Speaker Section Start */
+main {
+  margin-top: 5rem;
+}
+main h2 {
+  font-size: 50px;
+  text-align: center;
+  margin-bottom: 3.5rem;
+}
+/* speaker-grid */
+.speaker-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 33px;
+}
+main .grid-1,
+main .grid-2 {
+  display: flex;
+  gap: 33px;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+main .speaker {
+  width: clamp(300px, 40%, 550px);
+  border-radius: 10px;
+  border: 1px solid lightgray;
+}
+main .speaker img {
+  border-top-right-radius: 10px;
+  border-top-left-radius: 10px;
+  object-fit: cover;
+}
+main .content-box {
+  padding: 24px;
+}
+main .content-box .skill span {
+  font-size: 12px;
+  color: var(--logo-bg);
+}
+main .content-box .speaker-name h3 {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 8px;
+  margin-top: 8px;
+}
+main .content-box .work {
+  font-size: 14px;
+  color: #575757;
+}
+/* Speaker Section End */
