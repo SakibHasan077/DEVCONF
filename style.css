@@ -106,7 +106,7 @@ header {
 .bottom-button {
   margin-bottom: 5rem;
 }
-.bottom-button button{
+.bottom-button button {
   font-size: 24px;
   padding: 20px 55px;
 }
@@ -163,3 +163,114 @@ main .content-box .work {
   color: #575757;
 }
 /* Speaker Section End */
+
+/* Pricing Section Start */
+.pricing {
+  margin-top: 100px;
+}
+.pricing .title {
+  text-align: center;
+}
+.pricing .title h2 {
+  font-size: 42px;
+  color: #0d1b2a;
+  margin-bottom: 12px;
+}
+.pricing .title p {
+  color: #575757;
+}
+/* Pricing Grid */
+.pricing-grid {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  margin-top: 3rem;
+  padding: 0 10px;
+  flex-wrap: wrap;
+}
+.pricing-grid .item {
+  width: clamp(330px, 30%, 370px);
+  /* width: 370px; */
+  display: flex;
+  flex-direction: column;
+  padding: 32px;
+  border: 1px solid lightgray;
+  border-radius: 10px;
+}
+.pricing-grid .item-2 {
+  background-color: #0d1b2a;
+}
+.pricing-grid .item-3 {
+  background-color: #e5e7eb;
+}
+.pricing-grid .item .plan {
+  font-size: 13px;
+  font-weight: 600;
+  color: #888888;
+  text-transform: uppercase;
+}
+.pricing-grid .item-2 .plan {
+  color: #93c5fd;
+}
+.pricing-grid .item-2 .amount {
+  color: #fff;
+}
+.pricing-grid .item-2 .numberOfUser {
+  color: rgba(255, 255, 255, 0.5);
+}
+.pricing-grid .item .amount {
+  font-size: 40px;
+  font-weight: bold;
+  margin-top: 8px;
+  margin-bottom: 4px;
+}
+.pricing-grid .item .numberOfUser {
+  font-size: 13px;
+  font-weight: 600;
+  color: #888888;
+  margin-bottom: 20px;
+}
+
+.pricing-grid ul {
+  list-style-type: disc;
+  list-style-position: inside;
+  margin-bottom: 20px;
+}
+.pricing-grid ul li::marker {
+  color: var(--logo-bg);
+}
+.pricing-grid ul li {
+  font-size: 14px;
+  color: #333333;
+  margin-top: 10px;
+}
+.pricing-grid .item-2 li {
+  color: rgba(255, 255, 255, 0.8);
+}
+.pricing-btn {
+  background-color: white;
+  border: 1px solid var(--logo-bg);
+  color: var(--logo-bg);
+  font-size: 16px;
+  font-weight: bold;
+}
+.pricing-grid .item-2 .pricing-btn {
+  background-color: var(--logo-bg);
+  color: white;
+}
+.pricing-grid .item-2 .pricing-btn:hover {
+  background-color: #0c2f91;
+}
+.pricing-grid .item-3 .pricing-btn {
+  border: 1px solid #0D1B2A;
+  color: #0D1B2A;
+}
+.pricing-grid .item-3 .pricing-btn:hover {
+  color: #fff;
+  border: 1px solid var(--logo-bg);
+}
+.pricing-btn:hover {
+  color: white;
+}
+/* Pricing Section End */
