@@ -274,3 +274,35 @@ main .content-box .work {
   color: white;
 }
 /* Pricing Section End */
+
+/* Footer Section Start */
+footer{
+  padding: 3.5rem ;
+  background-color: #0D1B2A;
+  margin-top: 80px;
+}
+.top-foot{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.top-foot .social-icons{
+  font-size: 20px;
+  color: rgba(255, 255, 255, 0.8);
+  display: flex;
+  gap: 20px;
+}
+.top-foot .social-icons i{
+  cursor: pointer;
+}
+footer hr{
+  width: 90%;
+  margin: auto;
+}
+.bottom-foot {
+  margin-top: 30px;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.8);
+}
+/* Footer Section End */
