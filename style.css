@@ -6,4 +6,63 @@
 html {
   scroll-behavior: smooth;
 }
+body {
+  background-color: white;
+  font-family: var(--mainFont);
+}
+:root {
+  --mainFont: "Inter", sans-serif;
+  --logo-bg: #1d4ed8;
+}
+/* Custom Style */
+ul {
+  list-style: none;
+}
+a {
+  color: black;
+  text-decoration: none;
+}
+img {
+  width: 100%;
+}
+.container {
+  max-width: 75rem;
+  margin: auto;
+}
+.main-btn {
+  color: white;
+  padding: 12px 40px;
+  background-color: var(--logo-bg);
+  border: 0;
+  border-radius: 10px;
+  font-weight: bold;
+  transition: all 0.2s linear;
+  cursor: pointer;
+}
+.main-btn:hover {
+  background-color: #0c2f91;
+}
 
+/* Nav Section Start */
+nav {
+  padding: 15px 20px;
+  width: 100%;
+  background-color: white;
+}
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+nav .middle ul {
+  display: flex;
+  gap: 24px;
+}
+nav .middle ul li a {
+  color: #575757;
+}
+nav .middle ul li a:hover {
+  color: var(--logo-bg);
+}
+/* Nav Section End  */
