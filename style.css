@@ -263,8 +263,8 @@ main .content-box .work {
   background-color: #0c2f91;
 }
 .pricing-grid .item-3 .pricing-btn {
-  border: 1px solid #0D1B2A;
-  color: #0D1B2A;
+  border: 1px solid #0d1b2a;
+  color: #0d1b2a;
 }
 .pricing-grid .item-3 .pricing-btn:hover {
   color: #fff;
@@ -275,28 +275,146 @@ main .content-box .work {
 }
 /* Pricing Section End */
 
+/* Job Board Section Start */
+.job-board {
+  margin-top: 100px;
+}
+.job-board .title {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+.job-board .title h2 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+.job-board .title p {
+  color: #575757;
+}
+/* Job Cards Container */
+.job-cards-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  width: 100%;
+  padding: 20px;
+}
+
+/* Universal Card styling */
+.job-card {
+  /* background-color: #1e1e1e; */
+  width: clamp(330px, 30%, 370px);
+  height: 390px;
+  border: 1px solid lightgray;
+  border-radius: 12px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0px 0px 2px 0px ;
+}
+
+
+
+/* Card elements */
+.card-logo {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+}
+.card-logo i {
+  font-size: 48px;
+}
+.card-logo img {
+  width: 170%;
+}
+
+.job-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin: 0;
+  z-index: 1;
+}
+
+.company-name {
+  font-size: 1rem;
+  color: #575757;
+  margin: 5px 0 20px 0;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  z-index: 1;
+  font-weight: 700;
+}
+
+.salary-estimate {
+  font-size: 0.9rem;
+  color: #888888;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 25px;
+  z-index: 1;
+}
+
+.salary-icon {
+  font-size: 1rem;
+}
+
+/* Apply Buttons */
+.apply-button {
+  width: 100%;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: opacity 0.4s ease;
+  z-index: 1;
+  border: 1px solid var(--logo-bg);
+  color: #fff;
+  background-color: var(--logo-bg);
+}
+
+.apply-button:hover {
+  opacity: 0.85;
+  background-color: #0c2f91;
+}
+
+/* Job Board Section  End */
+
 /* Footer Section Start */
-footer{
-  padding: 3.5rem ;
-  background-color: #0D1B2A;
+footer {
+  padding: 3.5rem;
+  background-color: #0d1b2a;
   margin-top: 80px;
 }
-.top-foot{
+.top-foot {
   display: flex;
   justify-content: space-between;
   align-items: center;
   margin-bottom: 20px;
 }
-.top-foot .social-icons{
+.top-foot .social-icons {
   font-size: 20px;
   color: rgba(255, 255, 255, 0.8);
   display: flex;
   gap: 20px;
 }
-.top-foot .social-icons i{
+.top-foot .social-icons i {
   cursor: pointer;
 }
-footer hr{
+footer hr {
   width: 90%;
   margin: auto;
 }

@@ -12,7 +12,13 @@
       rel="stylesheet"
     />
     <!-- Font Awesome Link -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
     <!-- Custom CSS -->
     <link rel="stylesheet" href="./style.css" />
   </head>
@@ -86,7 +92,6 @@
                 <div class="speaker-name"><h3>Andrej Karpathy</h3></div>
 
                 <div class="work">Pretraining team, Anthropic</div>
-
               </div>
             </div>
 
@@ -102,7 +107,6 @@
                 <div class="speaker-name"><h3>Demis Hassabis</h3></div>
 
                 <div class="work">Co-Founder and CEO, Google DeepMind</div>
-
               </div>
             </div>
           </div>
@@ -159,7 +163,7 @@
             <p class="plan">Standard</p>
             <p class="amount">$399</p>
             <p class="numberOfUser">per person</p>
-            <hr>
+            <hr />
             <ul>
               <li>Access to all 3 conference days</li>
               <li>48 curated technical talks</li>
@@ -175,7 +179,7 @@
             <p class="plan">Pro</p>
             <p class="amount">$749</p>
             <p class="numberOfUser">per person</p>
-            <hr>
+            <hr />
             <ul>
               <li>Everything in Standard</li>
               <li>Unlimited workshop access</li>
@@ -191,7 +195,7 @@
             <p class="plan">Team</p>
             <p class="amount">$5,999</p>
             <p class="numberOfUser">up to 10 people</p>
-            <hr>
+            <hr />
             <ul>
               <li>Everything in Pro (10 seats)</li>
               <li>Dedicated team lounge access</li>
@@ -207,12 +211,105 @@
     </section>
     <!-- Pricing Section End -->
 
+    <!-- Job Board section start -->
+    <section class="job-board">
+      <div class="container">
+        <div class="title">
+          <h2>Developer Job Board</h2>
+          <p>
+            Discover exciting opportunities from leading technology companies
+            attending DevConf 2026.
+          </p>
+        </div>
+
+        <div class="job-cards-container">
+          <!-- Card 1: Vercel -->
+          <div class="job-card">
+            <div class="card-logo">
+              <!-- Placeholder V logo SVG -->
+              <svg width="60" height="60" viewBox="0 0 100 100">
+                <path d="M50 10 L90 90 L10 90 Z" fill="#000" />
+              </svg>
+            </div>
+            <h2 class="job-title">SENIOR REACT ENGINEER</h2>
+            <p class="company-name">VERCEL</p>
+            <div class="salary-estimate">ESTIMATE: $165k - $190k + Equity</div>
+            <button class="apply-button">APPLY NOW</button>
+          </div>
+
+          <!-- Card 2: OpenAI -->
+          <div class="job-card">
+            <div class="card-logo">
+              <!-- Placeholder X logo SVG -->
+              <i class="fa-brands fa-openai"></i>
+            </div>
+            <h2 class="job-title">ML ENGINEER (LARGE MODELS)</h2>
+            <p class="company-name">OPENAI</p>
+            <div class="salary-estimate">ESTIMATE: $195k - $230k + RSUs</div>
+            <button class="apply-button">APPLY NOW</button>
+          </div>
+
+          <!-- Card 3: Google DeepMind -->
+          <div class="job-card">
+            <div class="card-logo">
+              <!-- Placeholder G logo SVG -->
+              <img
+                src="./images/2a5758d6-4edb-4047-87bb-e6b94dbbbab0-cover.png"
+                alt=""
+              />
+            </div>
+            <h2 class="job-title">RESEARCH SCIENTIST, AI APPLICATIONS</h2>
+            <p class="company-name">GOOGLE DEEPMIND</p>
+            <div class="salary-estimate">ESTIMATE: $170k - $210k + Bonus</div>
+            <button class="apply-button">APPLY NOW</button>
+          </div>
+
+          <div class="job-card">
+            <div class="card-logo">
+              <i class="fa-brands fa-github"></i>
+            </div>
+            <h2 class="job-title">DEVOPS & INFRASTRUCTURE ENGINEER</h2>
+            <p class="company-name">GITHUB</p>
+            <div class="salary-estimate">
+              ESTIMATE: $150k - $185k + Remote Perks
+            </div>
+            <button class="apply-button">APPLY NOW</button>
+          </div>
+
+          <div class="job-card">
+            <div class="card-logo">
+              <i class="fa-brands fa-meta" style="color: #1d4ed8;"></i>
+            </div>
+            <h2 class="job-title">PRODUCT DESIGNER (UI/UX)</h2>
+            <p class="company-name">META</p>
+            <div class="salary-estimate">ESTIMATE: $140k - $175k + Stocks</div>
+            <button class="apply-button">APPLY NOW</button>
+          </div>
+
+          <div class="job-card">
+            <div class="card-logo">
+              <img src="./images/stripe.png" alt="" style="width: 100%">
+            </div>
+            <h2 class="job-title">BACKEND SOFTWARE ENGINEER (PAYMENTS)</h2>
+            <p class="company-name">STRIPE</p>
+            <div class="salary-estimate">ESTIMATE: $160k - $200k + Equity</div>
+            <button class="apply-button">APPLY NOW</button>
+          </div>
+        </div>
+
+
+      </div>
+    </section>
+    <!-- Job Board section End -->
+
     <!-- Footer Section Start -->
     <footer>
       <div class="container">
         <div class="top-foot">
           <div class="logo">
-            <a href="/"><img src="./images/footer-logo.png" alt="Footer Logo"></a>
+            <a href="/"
+              ><img src="./images/footer-logo.png" alt="Footer Logo"
+            /></a>
           </div>
 
           <div class="social-icons">
@@ -222,10 +319,8 @@
             <i class="fa-brands fa-github"></i>
           </div>
         </div>
-        <hr>
-        <div class="bottom-foot">
-          © 2026 DevConf. All rights reserved.
-        </div>
+        <hr />
+        <div class="bottom-foot">© 2026 DevConf. All rights reserved.</div>
       </div>
     </footer>
     <!-- Footer Section End -->
