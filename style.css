@@ -43,6 +43,10 @@ img {
   background-color: #0c2f91;
 }
 
+.title {
+  padding: 20px;
+}
+
 /* Nav Section Start */
 nav {
   padding: 15px 20px;
@@ -54,6 +58,7 @@ nav {
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
+  gap: 20px;
 }
 nav .middle ul {
   display: flex;
@@ -404,6 +409,8 @@ footer {
   justify-content: space-between;
   align-items: center;
   margin-bottom: 20px;
+  flex-wrap: wrap;
+  gap: 20px;
 }
 .top-foot .social-icons {
   font-size: 20px;
